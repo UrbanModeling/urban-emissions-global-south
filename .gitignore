@@ -1,0 +1,13 @@
+# Data, logs and outputs are not versioned
+/data/
+/logs/
+/output/
+/fig/
+NOTES.md
+.claude/
+.venv/
+.env
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

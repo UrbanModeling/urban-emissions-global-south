@@ -1,0 +1,11 @@
+numpy
+pandas
+geopandas
+rasterio
+rasterstats
+netCDF4
+pyproj
+scipy
+scikit-learn
+linearmodels
+matplotlib
